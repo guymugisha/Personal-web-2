@@ -1,0 +1,44 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  color: white;
+  text-align: center;
+  background-size: cover;
+  background-position: center;
+  min-height: 100vh;
+}
+
+nav {
+  background-color: rgba(0, 0, 0, 0.6);
+  padding: 1em;
+  display: flex;
+  justify-content: center;
+  gap: 1em;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+main {
+  padding: 3em 1em;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 1em;
+  padding: 0.8em 1.5em;
+  background-color: #0077cc;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+.home { background-image: url('images/home.jpg'); }
+.about { background-image: url('images/about.jpg'); }
+.skills { background-image: url('images/skills.jpg'); }
+.projects { background-image: url('images/projects.jpg'); }
+.journey { background-image: url('images/journey.jpg'); }
+.contact { background-image: url('images/contact.jpg'); }
